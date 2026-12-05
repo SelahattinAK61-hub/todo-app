@@ -1,36 +1,45 @@
-.kartlar {
-    display: flex;
-    gap: 20px;
-    padding: 10px;
+body{
+    max-width: 500px;
+    margin:0 auto ;
+    font-family: arial, sans-serif;
+
+}
+h1 {
+    text-align:center;
+    color:darkblue;
+
+
+}
+.input-group {
+  display: flex;
+  gap: 10px;
 }
 
-.kart {
-    border: 2px solid black;
-    padding: 20px;
+.input-group input {
+  flex: 1;
+  padding: 10px;
 }
 
-img {
-    width: 400px;
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 8px;
 }
-
-nav ul {
-    display: flex;
-    gap: 50px;
-    justify-content: center;
+ul{
     list-style: none;
+    padding:0;
 }
 
-p {
-    font-size: 15px;
-}
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
 
-main {
-    max-width: 600px;
-    margin: 0 auto;
 }
-
-@media (max-width: 500px) {
-    .kartlar {
-        flex-direction: column;
-    }
+button:hover{
+    background-color: darkblue;
 }
